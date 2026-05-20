@@ -30,7 +30,7 @@ const HeaderAdmin = ({ user, onMenuClick }) => {
                                                   />
               </div>
               <div>
-                <h1 className="text-xl font-bold text-gray-800">Admin WasteGame</h1>
+                <h1 className="text-xl font-bold text-gray-800">Admin CIRKULA</h1>
                 <p className="text-xs text-gray-500">Super Admin Dashboard</p>
               </div>
             </div>
